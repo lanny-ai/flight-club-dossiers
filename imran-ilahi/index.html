@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Imran Ilahi // Strategic Intelligence Dossier</title>
+<meta name="description" content="Classified strategic intelligence dossier prepared exclusively for Imran Ilahi by AI Momentum Labs.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Imran Ilahi // Classified Dossier">
+<meta property="og:description" content="Your personalized strategic intelligence report from AI Momentum Labs.">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;600;700&family=Special+Elite&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Source Sans 3', sans-serif;
+    background: #0a0a0f;
+    color: #d4d0c8;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  .page-bg {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background:
+      radial-gradient(ellipse at 20% 20%, rgba(180,40,40,0.05) 0%, transparent 50%),
+      radial-gradient(ellipse at 80% 80%, rgba(180,140,60,0.03) 0%, transparent 50%);
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .top-bar {
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, #5c1010, #c41e1e, #d4a24c, #c41e1e, #5c1010);
+    position: fixed;
+    top: 0;
+    z-index: 100;
+  }
+
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 60px 24px 80px;
+    position: relative;
+    z-index: 1;
+  }
+
+  /* Header */
+  .header {
+    text-align: center;
+    margin-bottom: 40px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid rgba(196,30,30,0.3);
+  }
+
+  .classification {
+    font-family: 'Special Elite', monospace;
+    font-size: 11px;
+    color: #c41e1e;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+
+  .dossier-title {
+    font-family: 'Oswald', sans-serif;
+    font-size: clamp(2rem, 6vw, 3.2rem);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    color: #e8e4df;
+    line-height: 1.1;
+  }
+
+  .dossier-subtitle {
+    font-family: 'Oswald', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    color: #d4a24c;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-top: 8px;
+  }
+
+  .header-meta {
+    font-family: 'Special Elite', monospace;
+    font-size: 10px;
+    color: #4a4540;
+    letter-spacing: 1px;
+    line-height: 1.8;
+    margin-top: 16px;
+  }
+
+  .stamp {
+    display: inline-block;
+    border: 2px solid #c41e1e;
+    padding: 4px 16px;
+    font-family: 'Special Elite', monospace;
+    font-size: 12px;
+    color: #c41e1e;
+    letter-spacing: 4px;
+    transform: rotate(-3deg);
+    margin-top: 12px;
+  }
+
+  /* Subject bar */
+  .subject-bar {
+    background: linear-gradient(135deg, rgba(180,40,40,0.12), rgba(180,40,40,0.04));
+    border: 1px solid rgba(196,30,30,0.2);
+    border-radius: 6px;
+    padding: 24px 28px;
+    margin-bottom: 36px;
+    text-align: center;
+  }
+
+  .subject-name {
+    font-family: 'Oswald', sans-serif;
+    font-size: clamp(1.5rem, 4vw, 2rem);
+    font-weight: 600;
+    color: #f0ece6;
+    letter-spacing: 2px;
+  }
+
+  .subject-org {
+    font-size: 15px;
+    color: #d4a24c;
+    font-weight: 600;
+    margin-top: 4px;
+  }
+
+  .subject-url {
+    font-family: 'Special Elite', monospace;
+    font-size: 11px;
+    color: #5a5550;
+    margin-top: 6px;
+  }
+
+  /* Video Section */
+  .video-section {
+    margin-bottom: 40px;
+  }
+
+  .video-container {
+    width: 100%;
+    aspect-ratio: 16/9;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 16px 48px rgba(0,0,0,0.5), 0 0 0 1px rgba(255,255,255,0.05);
+    background: #111;
+    position: relative;
+  }
+
+  .video-container iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+  }
+
+  .video-placeholder {
+    width: 100%;
+    aspect-ratio: 16/9;
+    border-radius: 8px;
+    background: linear-gradient(135deg, rgba(180,40,40,0.1), rgba(20,20,30,0.8));
+    border: 1px solid rgba(196,30,30,0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .video-placeholder .icon { font-size: 48px; opacity: 0.3; }
+  .video-placeholder .text {
+    font-family: 'Oswald', sans-serif;
+    font-size: 14px;
+    color: #5a5550;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+
+  .video-label {
+    font-family: 'Special Elite', monospace;
+    font-size: 10px;
+    color: #4a4540;
+    text-align: center;
+    margin-top: 10px;
+    letter-spacing: 2px;
+  }
+
+  /* Sections */
+  .section {
+    margin-bottom: 32px;
+  }
+
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+
+  .section-icon {
+    width: 32px;
+    height: 32px;
+    background: linear-gradient(135deg, #c41e1e, #8b1a1a);
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    flex-shrink: 0;
+  }
+
+  .section-title {
+    font-family: 'Oswald', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: #c41e1e;
+  }
+
+  .section-line {
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(90deg, rgba(196,30,30,0.3), transparent);
+  }
+
+  .section-body {
+    padding-left: 44px;
+    font-size: 14px;
+    line-height: 1.8;
+    color: #b0a898;
+  }
+
+  .section-body p { margin-bottom: 10px; }
+  .section-body strong { color: #d4d0c8; font-weight: 600; }
+
+  .section-body ul { list-style: none; padding: 0; }
+  .section-body li {
+    padding: 6px 0 6px 20px;
+    position: relative;
+    border-bottom: 1px solid rgba(255,255,255,0.03);
+  }
+  .section-body li:last-child { border-bottom: none; }
+  .section-body li::before {
+    content: '\25B8';
+    position: absolute;
+    left: 0;
+    color: #c41e1e;
+    font-size: 11px;
+  }
+
+  /* Highlight boxes */
+  .highlight-box {
+    background: linear-gradient(135deg, rgba(212,162,76,0.08), rgba(212,162,76,0.03));
+    border-left: 3px solid #d4a24c;
+    padding: 14px 18px;
+    margin: 12px 0;
+    border-radius: 0 5px 5px 0;
+  }
+
+  .highlight-box .label {
+    font-family: 'Oswald', sans-serif;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #d4a24c;
+    margin-bottom: 6px;
+  }
+
+  .alert-box {
+    background: linear-gradient(135deg, rgba(180,40,40,0.1), rgba(180,40,40,0.04));
+    border-left: 3px solid #c41e1e;
+    padding: 14px 18px;
+    margin: 12px 0;
+    border-radius: 0 5px 5px 0;
+  }
+
+  .alert-box .label {
+    font-family: 'Oswald', sans-serif;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #c41e1e;
+    margin-bottom: 6px;
+  }
+
+  /* Competitor table */
+  .comp-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    margin: 12px 0;
+  }
+
+  .comp-table th {
+    font-family: 'Oswald', sans-serif;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #d4a24c;
+    text-align: left;
+    padding: 8px 10px;
+    border-bottom: 1px solid rgba(212,162,76,0.2);
+  }
+
+  .comp-table td {
+    padding: 8px 10px;
+    border-bottom: 1px solid rgba(255,255,255,0.04);
+    color: #b0a898;
+  }
+
+  .comp-table .status-win { color: #4caf50; font-weight: 600; }
+  .comp-table .status-lose { color: #c41e1e; font-weight: 600; }
+  .comp-table .status-neutral { color: #d4a24c; }
+
+  /* Visibility meters */
+  .visibility-meter {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 8px 0;
+  }
+
+  .meter-bar {
+    flex: 1;
+    height: 10px;
+    background: rgba(255,255,255,0.06);
+    border-radius: 5px;
+    overflow: hidden;
+  }
+
+  .meter-fill {
+    height: 100%;
+    border-radius: 5px;
+    background: linear-gradient(90deg, #c41e1e, #d4a24c, #4caf50);
+  }
+
+  .meter-label {
+    font-family: 'Oswald', sans-serif;
+    font-size: 13px;
+    color: #d4a24c;
+    min-width: 40px;
+    text-align: right;
+    font-weight: 600;
+  }
+
+  .meter-name {
+    font-size: 11px;
+    color: #6a6560;
+    min-width: 70px;
+  }
+
+  /* Multiplier grid */
+  .multiplier-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin: 12px 0;
+  }
+
+  @media (max-width: 600px) {
+    .multiplier-grid { grid-template-columns: 1fr; }
+    .section-body { padding-left: 0; }
+  }
+
+  .multiplier-card {
+    background: rgba(255,255,255,0.02);
+    border: 1px solid rgba(255,255,255,0.06);
+    border-top: 3px solid #c41e1e;
+    border-radius: 0 0 6px 6px;
+    padding: 16px 18px;
+  }
+
+  .multiplier-card .mc-number {
+    font-family: 'Oswald', sans-serif;
+    font-size: 24px;
+    color: #c41e1e;
+    font-weight: 700;
+  }
+
+  .multiplier-card .mc-title {
+    font-family: 'Oswald', sans-serif;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #d4a24c;
+    margin: 4px 0;
+  }
+
+  .multiplier-card .mc-desc {
+    font-size: 12px;
+    color: #8a8078;
+    line-height: 1.6;
+  }
+
+  /* OSCortex recs */
+  .oscortex-rec {
+    background: linear-gradient(135deg, rgba(30,58,95,0.15), rgba(30,58,95,0.05));
+    border: 1px solid rgba(30,80,140,0.2);
+    border-radius: 6px;
+    padding: 14px 18px;
+    margin: 10px 0;
+  }
+
+  .oscortex-rec .rec-header {
+    font-family: 'Oswald', sans-serif;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #5a9fd4;
+    margin-bottom: 4px;
+  }
+
+  .oscortex-rec .rec-agent { font-weight: 600; color: #d4d0c8; }
+  .oscortex-rec .rec-desc { font-size: 13px; color: #8a8078; margin-top: 4px; line-height: 1.6; }
+
+  /* Divider */
+  .divider {
+    text-align: center;
+    margin: 48px 0;
+    color: #2a2520;
+    font-size: 12px;
+    letter-spacing: 6px;
+  }
+
+  .divider::before, .divider::after {
+    content: '';
+    display: inline-block;
+    width: 60px;
+    height: 1px;
+    background: rgba(196,30,30,0.2);
+    vertical-align: middle;
+    margin: 0 16px;
+  }
+
+  /* CTA Section */
+  .cta-section {
+    background: linear-gradient(135deg, rgba(212,162,76,0.08), rgba(212,162,76,0.02));
+    border: 1px solid rgba(212,162,76,0.15);
+    border-radius: 8px;
+    padding: 32px;
+    text-align: center;
+    margin-top: 48px;
+  }
+
+  .cta-title {
+    font-family: 'Oswald', sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: #d4a24c;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+  }
+
+  .cta-text {
+    font-size: 14px;
+    color: #8a8078;
+    line-height: 1.7;
+    max-width: 600px;
+    margin: 0 auto 20px;
+  }
+
+  .cta-button {
+    display: inline-block;
+    padding: 14px 36px;
+    background: linear-gradient(135deg, #c41e1e, #8b1a1a);
+    color: #f0ece6;
+    font-family: 'Oswald', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: all 0.3s;
+  }
+
+  .cta-button:hover {
+    background: linear-gradient(135deg, #d42828, #a02020);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 16px rgba(196,30,30,0.3);
+  }
+
+  /* Footer */
+  .footer {
+    text-align: center;
+    padding: 48px 20px 32px;
+    border-top: 1px solid rgba(255,255,255,0.04);
+    margin-top: 48px;
+  }
+
+  .footer-brand {
+    font-family: 'Oswald', sans-serif;
+    font-size: 10px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #2a2520;
+  }
+
+  .footer-brand span { color: #c41e1e; }
+
+  .footer-legal {
+    font-size: 10px;
+    color: #1a1815;
+    margin-top: 8px;
+  }
+
+  .letter p { font-size: 15px; color: #c4bcb0; }
+  .section-body em { color: #d4a24c; font-style: italic; }
+  .section-body a { color: #d4a24c; text-decoration: none; border-bottom: 1px dotted rgba(212,162,76,0.5); }
+  .section-body a:hover { color: #f0ece6; }
+  .comp-table td strong { color: #d4d0c8; }
+  .table-wrap { overflow-x: auto; }
+  .multiplier-grid.three { grid-template-columns: 1fr 1fr 1fr; }
+  @media (max-width: 700px) { .multiplier-grid.three { grid-template-columns: 1fr; } .comp-table { font-size: 12px; } .comp-table td, .comp-table th { padding: 6px 6px; } }
+  .cta-text.ps { font-size: 13px; color: #a09888; margin-bottom: 0; }
+  .sources .section-body { font-size: 12px; }
+</style>
+</head>
+<body>
+
+<div class="page-bg"></div>
+<div class="top-bar"></div>
+
+<div class="container">
+
+
+  <div class="header">
+    <div class="classification">// TOP SECRET // OSCORTEX INTELLIGENCE //</div>
+    <div class="dossier-title">Strategic Intelligence Dossier</div>
+    <div class="dossier-subtitle">Prepared Exclusively for Imran Ilahi // December 2026</div>
+    <div class="header-meta">
+      FILE NO: AML-2026-II01 &nbsp;|&nbsp; COMPILED: December 8, 2026 &nbsp;|&nbsp; CLASSIFICATION: EYES ONLY &nbsp;|&nbsp; ANALYST: OSCORTEX AI
+    </div>
+    <div class="stamp">Classified</div>
+  </div>
+
+  <div class="subject-bar">
+    <div class="subject-name">Imran Ilahi</div>
+    <div class="subject-org">Xim Associates // Marketing and Strategy</div>
+    <div class="subject-url">Greater Toronto Area, Ontario</div>
+  </div>
+
+  <!-- VIDEO -->
+  <div class="video-section">
+    <div class="video-placeholder">
+      <div class="icon">🎬</div>
+      <div class="text">Personalized Video Briefing Coming Soon</div>
+    </div>
+    <div class="video-label">// PERSONALIZED BRIEFING // PREPARED EXCLUSIVELY FOR IMRAN //</div>
+  </div>
+
+  <!-- OPENING LETTER -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">✉️</div>
+      <div class="section-title">Before You Read This</div>
+      <div class="section-line"></div>
+    </div>
+    <div class="section-body letter">
+      <p>Imran,</p>
+      <p>Gloria Russell told us about you. A marketer who is narrowing his niche. Who wants to offer AI lead generation to his clients. And who, very sensibly, does not want to spend the next two years becoming an AI engineer to do it.</p>
+      <p>You said "let's connect." Before we do, we did our homework.</p>
+      <p>Here is a funny thing about the page you are reading right now. <strong>An AI system researched you, mapped your business and built this file.</strong> It is exactly the kind of thing you could be handing to your own prospects next quarter. With your name on it, not ours.</p>
+      <p>Keep that in the back of your mind as you read.</p>
+      <div class="highlight-box"><div class="label">The Bottom Line</div>You do not have a marketing problem. You already know how to grow a business. What you are missing is a <strong>delivery system</strong>: a repeatable way to run AI lead generation for client after client without building it from scratch every time. That is a solvable problem. It is, in fact, the exact problem the Build Room was built for.</div>
+      <p>Fair warning: this is the view from the outside. You keep a low profile online, so there was not much to read. We have not seen your client list, your numbers or your niche. Where we guessed, we say so.</p>
+    </div>
+  </div>
+
+  <!-- SUBJECT PROFILE -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">👤</div>
+      <div class="section-title">Subject Profile</div>
+      <div class="section-line"></div>
+    </div>
+    <div class="section-body">
+      <p>You are a marketing and strategy consultant in the Greater Toronto Area. Your public business listing, under the name <strong>Xim Associates</strong> in Richmond Hill, puts your whole pitch in one line:</p>
+      <p><em>"I grow businesses with proven marketing strategies and tactics."</em></p>
+      <p>(We are matching that listing to you by name and by the email you use. If Xim Associates is an older name, tell us and we will fix the file.)</p>
+      <p>Here is what Gloria told us after meeting you:</p>
+      <ul>
+        <li>You are <strong>narrowing your niche</strong>, which tells us you already have enough experience to know which clients you do your best work for.</li>
+        <li>You want to <strong>use AI to offer lead generation to your clients</strong>. A new service line, not just a new tool.</li>
+        <li>You want help with the deep dive: how AI can <strong>automate the work, both for you and for your clients</strong>.</li>
+        <li>You are curious about Lanny's programs, and <strong>the Build Room</strong> in particular.</li>
+      </ul>
+      <div class="highlight-box"><div class="label">What We Heard You Want</div>A lead generation service powered by AI that you can sell to clients, plus the systems that keep your own business running without you doing everything by hand. (From Gloria Russell, December 8, 2026.)</div>
+      <p>That is a smart move at a smart time. Most small business owners know they should be "doing something with AI." Very few want to figure it out themselves. They want someone they trust to just make the leads show up. That someone could be you.</p>
+    </div>
+  </div>
+
+  <!-- SEARCH TEST -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">🎯</div>
+      <div class="section-title">Competitive Intelligence: The Search Test</div>
+      <div class="section-line"></div>
+    </div>
+    <div class="section-body">
+      <p>So here is the question. When a business owner in Toronto decides it is time to hire help with AI marketing and lead generation, <strong>who do they find?</strong></p>
+      <p>On December 8, 2026 we searched the way that owner would. We also looked for an AI-written "best AI marketing consultants in Canada" list, because that is increasingly where buyers start.</p>
+      <p>You were not there. Here is who was:</p>
+      <div class="table-wrap"><table class="comp-table">
+        <tr><th>Who Showed Up</th><th>What They Have</th><th>Your Edge</th></tr>
+        <tr><td>Agency directories (Clutch, Semrush partner lists)</td><td>Pages of firms ranked by reviews</td><td class="status-neutral">A buyer scrolling page 12 is ready for someone who simply explains it clearly</td></tr>
+        <tr><td>Toronto and Markham AI marketing agencies</td><td>Named on "best AI marketing consultant" roundups</td><td class="status-win">A consultant who knows the client personally beats a big agency on trust</td></tr>
+        <tr><td>Freelance marketing profiles</td><td>Searchable resumes and case studies</td><td class="status-lose">Your story and results are not published anywhere yet</td></tr>
+        <tr><td>Lead generation gig sellers</td><td>Cheap, instant "I will generate leads" offers</td><td class="status-win">Strategy first, then AI. They sell lists. You sell growth.</td></tr>
+      </table></div>
+      <div class="alert-box"><div class="label">Critical Gap</div>Outside one business directory listing with no website attached, we could not find you anywhere a search engine or an AI assistant can quote: no site, no case studies, no articles, no client stories. (Your LinkedIn profile may say more. We could not read it.) When someone asks ChatGPT who can help a Toronto business with AI lead generation, the answer is built from what is published. Today that answer names other people.</div>
+      <p>Here is the twist. That gap is not bad news. It means you get to <strong>launch your new niche cleanly</strong>, with one sharp message, instead of untangling years of generic "I do marketing" pages first.</p>
+    </div>
+  </div>
+
+  <!-- QUICK WINS -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">🔧</div>
+      <div class="section-title">Three Moves You Can Make This Week</div>
+      <div class="section-line"></div>
+    </div>
+    <div class="section-body">
+      <p>No strings attached. None of these needs us.</p>
+      <div class="alert-box"><div class="label">01 // Name the niche out loud</div>"I grow businesses" is true, and it is invisible. Finish this sentence and put it everywhere: "I help <em>[type of business]</em> get <em>[specific result]</em> using AI, without <em>[the thing they dread]</em>." The day you publish it, referrals get easier, because people finally know who to send you.</div>
+      <div class="alert-box"><div class="label">02 // Give your business a front door</div>Your business listing has no website on it. Even a single page with your niche line, one client story and a way to book a call turns every referral (like Gloria's) into someone who can check you out at 10 PM and say yes.</div>
+      <div class="alert-box"><div class="label">03 // Turn LinkedIn into a landing page</div>Your headline, banner and About section should say the niche line from Move 01 and point to that one page. It is the first place a referral looks you up, and right now it is doing less than it could (our guess, since we could not read it).</div>
+      <p>Bonus: an email address on your own domain makes the new niche look as established as you really are.</p>
+    </div>
+  </div>
+
+  <div class="divider">◆</div>
+
+  <!-- HIDDEN MULTIPLIERS -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">💎</div>
+      <div class="section-title">Hidden Multipliers</div>
+      <div class="section-line"></div>
+    </div>
+    <div class="section-body">
+      <p>Most people trying to start an "AI lead gen agency" are missing the hard parts. <strong>You already have them.</strong></p>
+      <div class="multiplier-grid">
+        <div class="multiplier-card"><div class="mc-number">01</div><div class="mc-title">You Know What to Say</div><div class="mc-desc">AI is very good at volume and very bad at strategy. The people struggling with AI lead generation are the ones who never learned marketing. You did. You bring the message, AI brings the reach.</div></div>
+        <div class="multiplier-card"><div class="mc-number">02</div><div class="mc-title">A Market That Already Trusts You</div><div class="mc-desc">If you have clients today (our guess, given your listing), they are your first buyers for the new service. Selling a new offer to people who already like you is the easiest sale in business.</div></div>
+        <div class="multiplier-card"><div class="mc-number">03</div><div class="mc-title">Tools That Run Per Client</div><div class="mc-desc">Several Build Room sessions are built for consultants. Discovery Engine researches a client or a prospect before you talk to them. Local Presence Audit checks what nearby customers see and builds a dossier page for the owner. Run them once per client and you have a service.</div></div>
+        <div class="multiplier-card"><div class="mc-number">04</div><div class="mc-title">A Network That Already Opened a Door</div><div class="mc-desc">Gloria met you once and went out of her way to make this introduction. That is what your network will do for you once it can repeat your niche in one sentence.</div></div>
+      </div>
+      <div class="highlight-box"><div class="label">The Big One</div>This file is a sales tool. Picture sending a page like this to a prospect before your first call: their search results, their gaps, three free fixes. By the time you talk, they are already sold on you. In the Build Room, you learn to make these for your own prospects.</div>
+    </div>
+  </div>
+
+  <!-- THE GAP -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">📐</div>
+      <div class="section-title">The Gap: Where You Are and Where You Could Be</div>
+      <div class="section-line"></div>
+    </div>
+    <div class="section-body">
+      <p>Imagine this. It is a Tuesday in March. Five clients have AI lead generation running. Each one got a research dossier before they signed, a lead capture page, automatic follow-up, and a monthly report. And you built all five from the same playbook. Here is what stands between today and that picture.</p>
+      <div class="table-wrap"><table class="comp-table">
+        <tr><th>Area</th><th>Today</th><th>In 90 Days</th><th>How We Close It</th></tr>
+        <tr><td><strong>Niche</strong></td><td>Narrowing it down (from Gloria)</td><td>One niche, one sentence, said the same way everywhere</td><td>Ideal Client Avatar and Positioning sessions</td></tr>
+        <tr><td><strong>Offer</strong></td><td>General marketing and strategy work (our guess)</td><td>A packaged "AI lead generation" service with clear deliverables</td><td>Signature Offer, then Offer Deep Dive</td></tr>
+        <tr><td><strong>Delivery</strong></td><td>No AI system to run for clients yet (from Gloria)</td><td>The same Build Room playbook run for every client</td><td>Discovery Engine, Lead Capture, Never Miss a Lead, Decision Machine</td></tr>
+        <tr><td><strong>Your Own Leads</strong></td><td>Referrals and introductions (our guess)</td><td>A weekly flow of conversations with your niche</td><td>Lead Gen Machine and LinkedIn Engine</td></tr>
+        <tr><td><strong>Visibility</strong></td><td>One directory listing, no website</td><td>A one-page home plus answer pages that AI assistants can quote</td><td>Search Answer Engine</td></tr>
+        <tr><td><strong>Sales</strong></td><td>Conversations as they come (our guess)</td><td>A dossier before every call and a script that closes</td><td>Discovery Engine on prospects, then Sales Script</td></tr>
+        <tr><td><strong>Proof</strong></td><td>Nothing published</td><td>Two or three client stories in your new niche</td><td>Proof Engine, with every client's permission</td></tr>
+        <tr><td><strong>Know-how</strong></td><td>Not equipped for the AI deep dive (from Gloria)</td><td>Confident building with AI, with Lanny and a room of builders beside you</td><td>Live build sessions every week, plus replays</td></tr>
+        <tr><td><strong>Time</strong></td><td>Every client depends on you personally (our guess)</td><td>Written processes someone else could run</td><td>SOP Creator, later Company Blueprint</td></tr>
+      </table></div>
+    </div>
+  </div>
+
+  <!-- BUILD ROOM OS MAP -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">🧭</div>
+      <div class="section-title">Your Build Room OS Map</div>
+      <div class="section-line"></div>
+    </div>
+    <div class="section-body">
+      <p>Build Room OS is our library of guided AI work sessions that run inside Claude. You describe what you want in plain words, and the right session walks you from idea to working system. For you, it splits into two tracks.</p>
+      <div class="highlight-box"><div class="label">Track One // Build Your Own Engine</div>Get Xim Associates clear, packaged and full of the right conversations.</div>
+      <div class="table-wrap"><table class="comp-table">
+        <tr><th>Stage</th><th>Session</th><th>What It Does for You</th></tr>
+        <tr><td class="status-neutral">Foundation</td><td><strong>Discovery Engine</strong></td><td>Researches your business first, then asks only what it could not find</td></tr>
+        <tr><td class="status-neutral">Foundation</td><td><strong>Ideal Client Avatar</strong></td><td>Finishes the niche decision you are already working on</td></tr>
+        <tr><td class="status-neutral">Foundation</td><td><strong>Positioning and Messaging</strong></td><td>Turns "I grow businesses" into the reason someone picks you</td></tr>
+        <tr><td class="status-neutral">Package</td><td><strong>Signature Offer</strong></td><td>Packages AI lead generation into a service you can explain in 60 seconds</td></tr>
+        <tr><td class="status-neutral">Package</td><td><strong>Offer Deep Dive</strong></td><td>Builds the value, the guarantee and the honest reasons to start now</td></tr>
+        <tr><td class="status-win">Reach</td><td><strong>LinkedIn Engine</strong></td><td>Profile as a landing page, three posts a week in your words, a daily outreach routine</td></tr>
+        <tr><td class="status-win">Reach</td><td><strong>Lead Gen Machine</strong></td><td>Warm network, outreach, referrals and pipeline, so introductions like Gloria's stop being luck</td></tr>
+        <tr><td class="status-lose">Convert</td><td><strong>Sales Script</strong></td><td>A consultative script, plus role play with a prospect before the real call</td></tr>
+        <tr><td class="status-lose">Convert</td><td><strong>Proof Engine</strong></td><td>Captures client wins as stories you have permission to use</td></tr>
+      </table></div>
+      <div class="highlight-box"><div class="label">Track Two // Deliver It for Clients</div>The same sessions, run once per client. This is your service.</div>
+      <div class="table-wrap"><table class="comp-table">
+        <tr><th>Stage</th><th>Session</th><th>What It Does for Your Client</th></tr>
+        <tr><td class="status-neutral">Diagnose</td><td><strong>Discovery Engine</strong></td><td>Researches the client or prospect before you ever get on a call</td></tr>
+        <tr><td class="status-neutral">Diagnose</td><td><strong>Local Presence Audit</strong></td><td>Shows what nearby customers find, ranks the fixes and builds a dossier page for the owner</td></tr>
+        <tr><td class="status-neutral">Diagnose</td><td><strong>Audience Insight</strong></td><td>Finds the exact words the client's customers use, with sources</td></tr>
+        <tr><td class="status-win">Capture</td><td><strong>Lead Capture</strong></td><td>Opt-in page, lead magnet and delivery automation in GoHighLevel</td></tr>
+        <tr><td class="status-win">Capture</td><td><strong>Ad Studio</strong></td><td>Three ad concepts and finished ads around the client's real face and proof</td></tr>
+        <tr><td class="status-win">Capture</td><td><strong>Search Answer Engine</strong></td><td>Gets the client found in Google, Maps and AI answers without ads</td></tr>
+        <tr><td class="status-lose">Follow Up</td><td><strong>Never Miss a Lead</strong></td><td>Missed-call texts, after-hours replies and enquiry follow-up</td></tr>
+        <tr><td class="status-lose">Follow Up</td><td><strong>Decision Machine</strong></td><td>The nurture campaign that turns a lead into a booked appointment</td></tr>
+        <tr><td class="status-lose">Follow Up</td><td><strong>Bring Them Back</strong></td><td>Win-back, referral and seasonal messages to past customers</td></tr>
+        <tr><td class="status-lose">Report</td><td><strong>Funnel Scorecard</strong></td><td>Measures every step and ranks the top three leaks to fix, weekly</td></tr>
+      </table></div>
+      <p>Later, as you add clients: <strong>SOP Creator</strong> to write the delivery down, <strong>Hiring Kit</strong> when you bring help on, and <strong>Agent Forge</strong> to turn a repeat process into an AI agent of your own.</p>
+    </div>
+  </div>
+
+  <!-- AI WORKFORCE -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">⚡</div>
+      <div class="section-title">Recommended AI Workforce</div>
+      <div class="section-line"></div>
+    </div>
+    <div class="section-body">
+      <p><strong>Three AI roles would carry most of the load. A starting sketch until we map your business together.</strong></p>
+      <div class="oscortex-rec"><div class="rec-header">Research</div><div class="rec-agent">Your Prospect Analyst</div><div class="rec-desc">Builds a dossier like this one on every prospect before you call them. You walk in knowing their gaps, and they walk in already impressed.</div></div>
+      <div class="oscortex-rec"><div class="rec-header">Delivery</div><div class="rec-agent">Your Campaign Builder</div><div class="rec-desc">Runs the client playbook: research, lead capture page, ads, follow-up messages. You review and approve. It does the hours of setup that used to eat your week.</div></div>
+      <div class="oscortex-rec"><div class="rec-header">Retention</div><div class="rec-agent">Your Reporting Assistant</div><div class="rec-desc">Pulls each client's numbers into a plain-English monthly report with the top three fixes. Clients who can see results renew.</div></div>
+    </div>
+  </div>
+
+  <!-- 90 DAY PATH -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">🗓️</div>
+      <div class="section-title">Your First 90 Days</div>
+      <div class="section-line"></div>
+    </div>
+    <div class="section-body">
+      <p>The goal: your new niche launched, your AI lead generation service sold to its first clients, and the playbook written down so client number five is as easy as client number one.</p>
+      <div class="multiplier-grid three">
+        <div class="multiplier-card"><div class="mc-number">M1</div><div class="mc-title">Choose and Package</div><div class="mc-desc">Lock the niche. Write the one sentence. Package the service. Put up your one-page home and fix LinkedIn.</div></div>
+        <div class="multiplier-card"><div class="mc-number">M2</div><div class="mc-title">Pilot</div><div class="mc-desc">Run the full client playbook for one or two friendly clients. Learn it hands-on in the live build sessions. Capture the first results with permission.</div></div>
+        <div class="multiplier-card"><div class="mc-number">M3</div><div class="mc-title">Sell</div><div class="mc-desc">Send prospect dossiers, run your outreach routine and close your first paying clients with the pilot stories as proof. Then plan round two.</div></div>
+      </div>
+      <p>There are two ways to do this with us. <strong>The Build Room</strong>, where you build it yourself each week with Lanny and Build Room OS, alongside members like Gloria. Or <strong>done for you</strong>, where our team builds the systems with you. Which one fits is exactly what our first conversation is for.</p>
+    </div>
+  </div>
+
+  <!-- QUESTIONS -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">❓</div>
+      <div class="section-title">Seven Questions We Would Love to Ask You</div>
+      <div class="section-line"></div>
+    </div>
+    <div class="section-body">
+      <p>No homework required. But if any of these spark a thought before we talk, jot it down.</p>
+      <ul>
+        <li>Which niches are on your shortlist, and which one makes you lean forward?</li>
+        <li>Who are your best clients today, and what do they already pay you for?</li>
+        <li>When you say "lead generation" to a client, what result do they picture: calls, booked appointments, sales?</li>
+        <li>Which tools do you and your clients use today for websites, email and CRM?</li>
+        <li>Where do most of your clients come from right now?</li>
+        <li>What part of client work eats the most of your week?</li>
+        <li>Do you want to do the building yourself, or have it built while you run the client relationships?</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta-section">
+    <div class="cta-title">So, What Happens Next?</div>
+    <div class="cta-text">You already said "let's connect." Good. The call is where this gets fun: 30 minutes, your questions and ours, and you leave with a clear first move for your niche and your new service, whether we work together or not. Bring this file. Bring your shortlist of niches. Lanny will take it from there.</div>
+    <div class="cta-text ps"><strong>P.S.</strong> Even if we never talk, do Move 01 this week. The day you can say your niche in one sentence is the day people like Gloria start sending you clients on purpose.</div>
+  </div>
+
+  <!-- SOURCES -->
+  <div class="section sources">
+    <div class="section-header">
+      <div class="section-icon">📁</div>
+      <div class="section-title">Sources</div>
+      <div class="section-line"></div>
+    </div>
+    <div class="section-body">
+      <p>Compiled from publicly available information and AI analysis on December 8, 2026. Anything marked as our guess is open to correction.</p>
+      <ul>
+        <li><a href="https://www.alignable.com/richmond-hill-on/xim-associates">Xim Associates: business listing, Richmond Hill</a></li>
+        <li><a href="https://www.lilachbullock.com/best-ai-marketing-consultants-in-canada/">"Best AI marketing consultants in Canada" roundup</a></li>
+        <li>Buyer-style searches for AI marketing and lead generation help in Toronto and Richmond Hill, December 8, 2026</li>
+        <li>Introduction from Gloria Russell, Russell Resources LLC, December 8, 2026</li>
+        <li>Build Room OS session library, December 2026</li>
+      </ul>
+    </div>
+  </div>
+
+</div>
+
+<div class="footer">
+  <div class="footer-brand">PREPARED BY <span>OSCORTEX</span> // AI MOMENTUM LABS // DECEMBER 2026</div>
+  <div class="footer-legal">This intelligence report was compiled using publicly available information and AI analysis.</div>
+</div>
+
+</body>
+</html>
