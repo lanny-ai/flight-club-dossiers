@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shelley Hagen // Strategic Intelligence Dossier</title>
+<meta name="description" content="Classified strategic intelligence dossier prepared exclusively for Shelley Hagen by AI Momentum Labs.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Shelley Hagen // Classified Dossier">
+<meta property="og:description" content="Your personalized strategic intelligence report from AI Momentum Labs.">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;600;700&family=Special+Elite&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Source Sans 3', sans-serif;
+    background: #0a0a0f;
+    color: #d4d0c8;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  .page-bg {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background:
+      radial-gradient(ellipse at 20% 20%, rgba(180,40,40,0.05) 0%, transparent 50%),
+      radial-gradient(ellipse at 80% 80%, rgba(180,140,60,0.03) 0%, transparent 50%);
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .top-bar {
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, #5c1010, #c41e1e, #d4a24c, #c41e1e, #5c1010);
+    position: fixed;
+    top: 0;
+    z-index: 100;
+  }
+
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 60px 24px 80px;
+    position: relative;
+    z-index: 1;
+  }
+
+  /* Header */
+  .header {
+    text-align: center;
+    margin-bottom: 40px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid rgba(196,30,30,0.3);
+  }
+
+  .classification {
+    font-family: 'Special Elite', monospace;
+    font-size: 11px;
+    color: #c41e1e;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+
+  .dossier-title {
+    font-family: 'Oswald', sans-serif;
+    font-size: clamp(2rem, 6vw, 3.2rem);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    color: #e8e4df;
+    line-height: 1.1;
+  }
+
+  .dossier-subtitle {
+    font-family: 'Oswald', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    color: #d4a24c;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-top: 8px;
+  }
+
+  .header-meta {
+    font-family: 'Special Elite', monospace;
+    font-size: 10px;
+    color: #4a4540;
+    letter-spacing: 1px;
+    line-height: 1.8;
+    margin-top: 16px;
+  }
+
+  .stamp {
+    display: inline-block;
+    border: 2px solid #c41e1e;
+    padding: 4px 16px;
+    font-family: 'Special Elite', monospace;
+    font-size: 12px;
+    color: #c41e1e;
+    letter-spacing: 4px;
+    transform: rotate(-3deg);
+    margin-top: 12px;
+  }
+
+  /* Subject bar */
+  .subject-bar {
+    background: linear-gradient(135deg, rgba(180,40,40,0.12), rgba(180,40,40,0.04));
+    border: 1px solid rgba(196,30,30,0.2);
+    border-radius: 6px;
+    padding: 24px 28px;
+    margin-bottom: 36px;
+    text-align: center;
+  }
+
+  .subject-name {
+    font-family: 'Oswald', sans-serif;
+    font-size: clamp(1.5rem, 4vw, 2rem);
+    font-weight: 600;
+    color: #f0ece6;
+    letter-spacing: 2px;
+  }
+
+  .subject-org {
+    font-size: 15px;
+    color: #d4a24c;
+    font-weight: 600;
+    margin-top: 4px;
+  }
+
+  .subject-url {
+    font-family: 'Special Elite', monospace;
+    font-size: 11px;
+    color: #5a5550;
+    margin-top: 6px;
+  }
+
+  /* Video Section */
+  .video-section {
+    margin-bottom: 40px;
+  }
+
+  .video-container {
+    width: 100%;
+    aspect-ratio: 16/9;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 16px 48px rgba(0,0,0,0.5), 0 0 0 1px rgba(255,255,255,0.05);
+    background: #111;
+    position: relative;
+  }
+
+  .video-container iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+  }
+
+  .video-placeholder {
+    width: 100%;
+    aspect-ratio: 16/9;
+    border-radius: 8px;
+    background: linear-gradient(135deg, rgba(180,40,40,0.1), rgba(20,20,30,0.8));
+    border: 1px solid rgba(196,30,30,0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .video-placeholder .icon { font-size: 48px; opacity: 0.3; }
+  .video-placeholder .text {
+    font-family: 'Oswald', sans-serif;
+    font-size: 14px;
+    color: #5a5550;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+
+  .video-label {
+    font-family: 'Special Elite', monospace;
+    font-size: 10px;
+    color: #4a4540;
+    text-align: center;
+    margin-top: 10px;
+    letter-spacing: 2px;
+  }
+
+  /* Sections */
+  .section {
+    margin-bottom: 32px;
+  }
+
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+
+  .section-icon {
+    width: 32px;
+    height: 32px;
+    background: linear-gradient(135deg, #c41e1e, #8b1a1a);
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    flex-shrink: 0;
+  }
+
+  .section-title {
+    font-family: 'Oswald', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: #c41e1e;
+  }
+
+  .section-line {
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(90deg, rgba(196,30,30,0.3), transparent);
+  }
+
+  .section-body {
+    padding-left: 44px;
+    font-size: 14px;
+    line-height: 1.8;
+    color: #b0a898;
+  }
+
+  .section-body p { margin-bottom: 10px; }
+  .section-body strong { color: #d4d0c8; font-weight: 600; }
+
+  .section-body ul { list-style: none; padding: 0; }
+  .section-body li {
+    padding: 6px 0 6px 20px;
+    position: relative;
+    border-bottom: 1px solid rgba(255,255,255,0.03);
+  }
+  .section-body li:last-child { border-bottom: none; }
+  .section-body li::before {
+    content: '\25B8';
+    position: absolute;
+    left: 0;
+    color: #c41e1e;
+    font-size: 11px;
+  }
+
+  /* Highlight boxes */
+  .highlight-box {
+    background: linear-gradient(135deg, rgba(212,162,76,0.08), rgba(212,162,76,0.03));
+    border-left: 3px solid #d4a24c;
+    padding: 14px 18px;
+    margin: 12px 0;
+    border-radius: 0 5px 5px 0;
+  }
+
+  .highlight-box .label {
+    font-family: 'Oswald', sans-serif;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #d4a24c;
+    margin-bottom: 6px;
+  }
+
+  .alert-box {
+    background: linear-gradient(135deg, rgba(180,40,40,0.1), rgba(180,40,40,0.04));
+    border-left: 3px solid #c41e1e;
+    padding: 14px 18px;
+    margin: 12px 0;
+    border-radius: 0 5px 5px 0;
+  }
+
+  .alert-box .label {
+    font-family: 'Oswald', sans-serif;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #c41e1e;
+    margin-bottom: 6px;
+  }
+
+  /* Competitor table */
+  .comp-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    margin: 12px 0;
+  }
+
+  .comp-table th {
+    font-family: 'Oswald', sans-serif;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #d4a24c;
+    text-align: left;
+    padding: 8px 10px;
+    border-bottom: 1px solid rgba(212,162,76,0.2);
+  }
+
+  .comp-table td {
+    padding: 8px 10px;
+    border-bottom: 1px solid rgba(255,255,255,0.04);
+    color: #b0a898;
+  }
+
+  .comp-table .status-win { color: #4caf50; font-weight: 600; }
+  .comp-table .status-lose { color: #c41e1e; font-weight: 600; }
+  .comp-table .status-neutral { color: #d4a24c; }
+
+  /* Visibility meters */
+  .visibility-meter {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 8px 0;
+  }
+
+  .meter-bar {
+    flex: 1;
+    height: 10px;
+    background: rgba(255,255,255,0.06);
+    border-radius: 5px;
+    overflow: hidden;
+  }
+
+  .meter-fill {
+    height: 100%;
+    border-radius: 5px;
+    background: linear-gradient(90deg, #c41e1e, #d4a24c, #4caf50);
+  }
+
+  .meter-label {
+    font-family: 'Oswald', sans-serif;
+    font-size: 13px;
+    color: #d4a24c;
+    min-width: 40px;
+    text-align: right;
+    font-weight: 600;
+  }
+
+  .meter-name {
+    font-size: 11px;
+    color: #6a6560;
+    min-width: 70px;
+  }
+
+  /* Multiplier grid */
+  .multiplier-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin: 12px 0;
+  }
+
+  @media (max-width: 600px) {
+    .multiplier-grid { grid-template-columns: 1fr; }
+    .section-body { padding-left: 0; }
+  }
+
+  .multiplier-card {
+    background: rgba(255,255,255,0.02);
+    border: 1px solid rgba(255,255,255,0.06);
+    border-top: 3px solid #c41e1e;
+    border-radius: 0 0 6px 6px;
+    padding: 16px 18px;
+  }
+
+  .multiplier-card .mc-number {
+    font-family: 'Oswald', sans-serif;
+    font-size: 24px;
+    color: #c41e1e;
+    font-weight: 700;
+  }
+
+  .multiplier-card .mc-title {
+    font-family: 'Oswald', sans-serif;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #d4a24c;
+    margin: 4px 0;
+  }
+
+  .multiplier-card .mc-desc {
+    font-size: 12px;
+    color: #8a8078;
+    line-height: 1.6;
+  }
+
+  /* OSCortex recs */
+  .oscortex-rec {
+    background: linear-gradient(135deg, rgba(30,58,95,0.15), rgba(30,58,95,0.05));
+    border: 1px solid rgba(30,80,140,0.2);
+    border-radius: 6px;
+    padding: 14px 18px;
+    margin: 10px 0;
+  }
+
+  .oscortex-rec .rec-header {
+    font-family: 'Oswald', sans-serif;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #5a9fd4;
+    margin-bottom: 4px;
+  }
+
+  .oscortex-rec .rec-agent { font-weight: 600; color: #d4d0c8; }
+  .oscortex-rec .rec-desc { font-size: 13px; color: #8a8078; margin-top: 4px; line-height: 1.6; }
+
+  /* Divider */
+  .divider {
+    text-align: center;
+    margin: 48px 0;
+    color: #2a2520;
+    font-size: 12px;
+    letter-spacing: 6px;
+  }
+
+  .divider::before, .divider::after {
+    content: '';
+    display: inline-block;
+    width: 60px;
+    height: 1px;
+    background: rgba(196,30,30,0.2);
+    vertical-align: middle;
+    margin: 0 16px;
+  }
+
+  /* CTA Section */
+  .cta-section {
+    background: linear-gradient(135deg, rgba(212,162,76,0.08), rgba(212,162,76,0.02));
+    border: 1px solid rgba(212,162,76,0.15);
+    border-radius: 8px;
+    padding: 32px;
+    text-align: center;
+    margin-top: 48px;
+  }
+
+  .cta-title {
+    font-family: 'Oswald', sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: #d4a24c;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+  }
+
+  .cta-text {
+    font-size: 14px;
+    color: #8a8078;
+    line-height: 1.7;
+    max-width: 600px;
+    margin: 0 auto 20px;
+  }
+
+  .cta-button {
+    display: inline-block;
+    padding: 14px 36px;
+    background: linear-gradient(135deg, #c41e1e, #8b1a1a);
+    color: #f0ece6;
+    font-family: 'Oswald', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: all 0.3s;
+  }
+
+  .cta-button:hover {
+    background: linear-gradient(135deg, #d42828, #a02020);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 16px rgba(196,30,30,0.3);
+  }
+
+  /* Footer */
+  .footer {
+    text-align: center;
+    padding: 48px 20px 32px;
+    border-top: 1px solid rgba(255,255,255,0.04);
+    margin-top: 48px;
+  }
+
+  .footer-brand {
+    font-family: 'Oswald', sans-serif;
+    font-size: 10px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #2a2520;
+  }
+
+  .footer-brand span { color: #c41e1e; }
+
+  .footer-legal {
+    font-size: 10px;
+    color: #1a1815;
+    margin-top: 8px;
+  }
+
+  .letter p { font-size: 15px; color: #c4bcb0; }
+  .section-body em { color: #d4a24c; font-style: italic; }
+  .section-body a { color: #d4a24c; text-decoration: none; border-bottom: 1px dotted rgba(212,162,76,0.5); }
+  .section-body a:hover { color: #f0ece6; }
+  .comp-table td strong { color: #d4d0c8; }
+  .table-wrap { overflow-x: auto; }
+  .multiplier-grid.three { grid-template-columns: 1fr 1fr 1fr; }
+  @media (max-width: 700px) { .multiplier-grid.three { grid-template-columns: 1fr; } .comp-table { font-size: 12px; } .comp-table td, .comp-table th { padding: 6px 6px; } }
+  .cta-text.ps { font-size: 13px; color: #a09888; margin-bottom: 0; }
+  .sources .section-body { font-size: 12px; }
+</style>
+</head>
+<body>
+
+<div class="page-bg"></div>
+<div class="top-bar"></div>
+
+<div class="container">
+
+  <div class="header">
+    <div class="classification">// TOP SECRET // OSCORTEX INTELLIGENCE //</div>
+    <div class="dossier-title">Strategic Intelligence Dossier</div>
+    <div class="dossier-subtitle">Prepared Exclusively for Shelley Hagen // December 2026</div>
+    <div class="header-meta">
+      FILE NO: AML-2026-SH01 &nbsp;|&nbsp; COMPILED: December 8, 2026 &nbsp;|&nbsp; CLASSIFICATION: EYES ONLY &nbsp;|&nbsp; ANALYST: OSCORTEX AI
+    </div>
+    <div class="stamp">Classified</div>
+  </div>
+
+  <div class="subject-bar">
+    <div class="subject-name">Shelley Hagen</div>
+    <div class="subject-org">Di-Rae Development Inc.</div>
+    <div class="subject-url">diraedevelopment.com</div>
+  </div>
+
+  <!-- VIDEO -->
+  <div class="video-section">
+    <div class="video-placeholder">
+      <div class="icon">🎬</div>
+      <div class="text">Personalized Video Briefing Coming Soon</div>
+    </div>
+    <div class="video-label">// PERSONALIZED BRIEFING // PREPARED EXCLUSIVELY FOR SHELLEY //</div>
+  </div>
+
+  <!-- OPENING LETTER -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">✉️</div>
+      <div class="section-title">Before You Read This</div>
+      <div class="section-line"></div>
+    </div>
+    <div class="section-body letter">
+      <p>Shelley,</p>
+      <p>Mike Nott told us you want to take more than 20 years of real estate investing, private lending and mindset teaching to a much bigger audience. And that you want AI to help you do it.</p>
+      <p>So before we ever got on a call with you, we did our homework.</p>
+      <p>This file is what we found. Some of it you will like. A little of it might sting. All of it is meant to be useful to you <strong>whether or not you ever work with us.</strong></p>
+      <p>Here is the short version:</p>
+      <div class="highlight-box"><div class="label">The Bottom Line</div>You do not have a knowledge problem. You do not have a credibility problem. You have a <strong>leverage</strong> problem. Right now your teaching only reaches people when you are in the room. And leverage happens to be the one thing AI is very, very good at.</div>
+      <p>Fair warning: everything here is the view from the outside. We read your two websites, listened to your podcast interviews and searched the way your future students search. We have not seen your numbers or your student list. Where we guessed, we say so.</p>
+    </div>
+  </div>
+
+  <!-- SUBJECT PROFILE -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">👤</div>
+      <div class="section-title">Subject Profile</div>
+      <div class="section-line"></div>
+    </div>
+    <div class="section-body">
+      <p>You have been investing full time since 2001 and teaching since 2003. You co-founded Di-Rae Development in Calgary and you have done deals in several Canadian provinces and across the border in Dallas/Fort Worth and Phoenix.</p>
+      <p>Most educators pick one lane. You have worked almost all of them: <strong>buy-and-hold, fix-and-flip, lease options, wholesaling, discount notes, foreclosures, land development and commercial property</strong>, with real working knowledge of real estate finance and contract law behind it.</p>
+      <p>One podcast host introduced you as the <strong>"Queen of Wholesale."</strong> Another episode is about the time you wholesaled jet fuel. Your bio says several of your mentees have gone on to win Hall of Fame awards for investing.</p>
+      <p>And you are not only helping investors. Through Di-Rae you help homeowners in hardship with cash, lease-purchase and owner-financed options. You help people the banks turned down get into a home through your Select Home Owner's Program. You run a 6 and 12 month Field Mentorship and a 3-Day Intensive with 24 hours of one-on-one coaching. And you facilitate private lending.</p>
+      <p>Then there is shelleyhagen.com, with 20+ years across telecommunications, corporate strategy and property development, including COO and board roles.</p>
+      <div class="highlight-box"><div class="label">What We Heard You Want</div>To take your investing, private lending and mindset teaching to the public on a much bigger scale, using AI to do it. (As Mike put it to us, December 2026.)</div>
+      <p>Your own line says it best: <em>"The most important human right is the right to dream! Dream Big!"</em> So let's talk about what dreaming big looks like from here.</p>
+    </div>
+  </div>
+
+  <!-- SEARCH TEST -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">🎯</div>
+      <div class="section-title">Competitive Intelligence: The Search Test</div>
+      <div class="section-line"></div>
+    </div>
+    <div class="section-body">
+      <p>Here is a question worth sitting with. When someone in Calgary finally decides they are ready to learn private lending, <strong>who do they find?</strong></p>
+      <p>On December 8, 2026 we searched exactly like that person would: "real estate investing mentor Calgary private lending course."</p>
+      <p>You were not there. Neither was Di-Rae. Here is who was:</p>
+      <div class="table-wrap"><table class="comp-table">
+        <tr><th>Who Showed Up</th><th>What They Have</th><th>Your Edge</th></tr>
+        <tr><td>A Calgary investing podcast</td><td>Regular, findable episodes</td><td class="status-win">You have done the deals they interview people about</td></tr>
+        <tr><td>A mortgage lender's podcast</td><td>Content that ranks for lending questions</td><td class="status-win">You teach both sides: the investor and the lender</td></tr>
+        <tr><td>A private lending group on Skool</td><td>An online community people can join today</td><td class="status-lose">You have no online program to join yet</td></tr>
+        <tr><td>Udemy courses</td><td>Cheap, instant access</td><td class="status-neutral">Real Canadian and U.S. deal experience they cannot fake</td></tr>
+        <tr><td>Local investor meetups</td><td>A room full of your exact buyers</td><td class="status-neutral">A natural stage for you, not a rival</td></tr>
+      </table></div>
+      <div class="alert-box"><div class="label">Critical Gap</div>We could not find your teaching published anywhere a search engine or an AI assistant can quote it: no articles, no free training, no student stories, no course page. (Your email signature links a YouTube channel we could not review, so you may be ahead of us there.) When someone asks ChatGPT or Google who can teach private lending in Western Canada, the answer is built from what is published. Today that answer names other people.</div>
+      <p>The good news? That is the easiest kind of gap to close. You already have the substance. It just is not written down where the internet can see it.</p>
+    </div>
+  </div>
+
+  <!-- QUICK WINS -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">🔧</div>
+      <div class="section-title">Three Fixes You Can Make This Week</div>
+      <div class="section-line"></div>
+    </div>
+    <div class="section-body">
+      <p>No strings attached. Each of these takes under an hour, and you can hand this list to whoever looks after your website.</p>
+      <div class="alert-box"><div class="label">01 // Fix the call buttons</div>On diraedevelopment.com, the "Schedule a free consultation" button and the tap-to-call phone links point to a blank number. So the person on their phone who is ready to talk to you right now... can't.</div>
+      <div class="alert-box"><div class="label">02 // Publish the rent-to-own form</div>The application link on your rent-to-own page goes to a preview address instead of a live page. It looks like a HighLevel funnel that was never switched to published (our guess). Every buyer the banks turned down who clicks it hits a dead end.</div>
+      <div class="alert-box"><div class="label">03 // Show your proof</div>Your site has no testimonials, student results or case stories. Yet you have mentees with Hall of Fame awards. Two or three short stories would change how every first-time visitor reads the whole site.</div>
+      <p>Bonus: a quick proofread of the rent-to-own FAQ would catch a few typos and a stray formatting mark.</p>
+    </div>
+  </div>
+
+  <div class="divider">◆</div>
+
+  <!-- HIDDEN MULTIPLIERS -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">💎</div>
+      <div class="section-title">Hidden Multipliers</div>
+      <div class="section-line"></div>
+    </div>
+    <div class="section-body">
+      <p>Most people who want to sell courses spend years building the four things below. <strong>You already own all four.</strong> They just are not packaged for an online audience yet.</p>
+      <div class="multiplier-grid">
+        <div class="multiplier-card"><div class="mc-number">01</div><div class="mc-title">A Finished Curriculum in Your Head</div><div class="mc-desc">Twenty-plus years of teaching deal structuring, private lending, wholesaling and lease options means the material already exists. AI can interview you, capture it and turn it into modules, a book and a searchable knowledge base. You record once. It teaches many times.</div></div>
+        <div class="multiplier-card"><div class="mc-number">02</div><div class="mc-title">A 3-Day Format That Already Works</div><div class="mc-desc">Your 3-Day Intensive maps almost exactly onto a 3-day online bootcamp. The same agenda can run on Zoom for 50 or 500 people, while the one-on-one version stays your premium tier.</div></div>
+        <div class="multiplier-card"><div class="mc-number">03</div><div class="mc-title">A Niche Almost Nobody Can Copy</div><div class="mc-desc">Very few educators teach private lending and creative financing with real deals on both sides of the border behind them. Add the mindset piece and you have a clear reason for someone to choose you over a $19 course.</div></div>
+        <div class="multiplier-card"><div class="mc-number">04</div><div class="mc-title">Proof and Relationships You Have Not Used</div><div class="mc-desc">Hall of Fame mentees, years of students, a power team of lawyers, lenders and brokers, and investing clubs across North America. Every one of them is a testimonial, a referral, a joint webinar or a speaking stage waiting to happen.</div></div>
+      </div>
+      <div class="highlight-box"><div class="label">One More (Our Guess)</div>From the way your site is built, Di-Rae looks like it already runs on a HighLevel-style platform. If so, the lead capture, email follow-up and course delivery can be built on tools you already pay for.</div>
+    </div>
+  </div>
+
+  <!-- THE GAP -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">📐</div>
+      <div class="section-title">The Gap: Where You Are and Where You Could Be</div>
+      <div class="section-line"></div>
+    </div>
+    <div class="section-body">
+      <p>Imagine your method teaching students in Toronto, Phoenix and Halifax on a Tuesday afternoon while you are out looking at a property. That is the whole idea. Here is what stands between today and that picture.</p>
+      <div class="table-wrap"><table class="comp-table">
+        <tr><th>Area</th><th>Today</th><th>In 90 Days</th><th>How We Close It</th></tr>
+        <tr><td><strong>Reach</strong></td><td>Live classes and one-on-one coaching</td><td>An online program anyone in Canada or the U.S. can join</td><td>Turn your 3-Day Intensive into an online bootcamp</td></tr>
+        <tr><td><strong>Knowledge</strong></td><td>20+ years of method, mostly in your head (our guess)</td><td>A captured curriculum: modules, a book, a knowledge base</td><td>AI-led interviews that turn your stories into lessons</td></tr>
+        <tr><td><strong>Offer</strong></td><td>Mentorship by application, no published program</td><td>A clear ladder: free training, online course, intensive, mentorship</td><td>Signature offer and value ladder work</td></tr>
+        <tr><td><strong>Visibility</strong></td><td>Not found in a buyer-style search</td><td>Cited when people ask Google or ChatGPT about private lending in Canada</td><td>One answer page a week, plus podcasts and stages</td></tr>
+        <tr><td><strong>Lead Capture</strong></td><td>A contact form and call buttons that need fixing</td><td>A free class or guide that captures every interested student</td><td>Opt-in page, lead magnet and delivery automation</td></tr>
+        <tr><td><strong>Follow-up</strong></td><td>Personal replies within 24 hours</td><td>Follow-up that feels personal for every single lead</td><td>Email and text sequences in HighLevel</td></tr>
+        <tr><td><strong>Proof</strong></td><td>No testimonials published</td><td>A bank of student wins used everywhere</td><td>A simple way to capture stories with permission</td></tr>
+        <tr><td><strong>Brand</strong></td><td>Two websites telling two different stories</td><td>One clear story: investor, lender, teacher</td><td>Positioning and messaging, then one look</td></tr>
+        <tr><td><strong>Time</strong></td><td>Every student needs you personally (our guess)</td><td>An AI assistant answers routine questions in your voice</td><td>An AI teaching assistant trained on your material</td></tr>
+      </table></div>
+    </div>
+  </div>
+
+  <!-- BUILD ROOM OS MAP -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">🧭</div>
+      <div class="section-title">Your Build Room OS Map</div>
+      <div class="section-line"></div>
+    </div>
+    <div class="section-body">
+      <p>Build Room OS is our library of guided AI work sessions. Each one takes a single step from idea to working system. Sixteen of them line up with your next stage, in roughly the order you would run them.</p>
+      <div class="table-wrap"><table class="comp-table">
+        <tr><th>Stage</th><th>Session</th><th>What It Does for You</th></tr>
+        <tr><td class="status-neutral">Foundation</td><td><strong>Discovery Engine</strong></td><td>Researches Di-Rae first, then asks you only what it could not find, so you start ahead instead of from a blank page</td></tr>
+        <tr><td class="status-neutral">Foundation</td><td><strong>Ideal Client Avatar</strong></td><td>Pins down the student you teach best: new investors, would-be private lenders, or both</td></tr>
+        <tr><td class="status-neutral">Foundation</td><td><strong>Audience Insight</strong></td><td>Finds the exact words Canadian investors use about private lending and creative financing</td></tr>
+        <tr><td class="status-neutral">Foundation</td><td><strong>Positioning and Messaging</strong></td><td>Turns two websites and two stories into one clear reason to learn from you</td></tr>
+        <tr><td class="status-neutral">Package</td><td><strong>Signature Offer</strong></td><td>Names and packages your method into a program you can explain in 60 seconds</td></tr>
+        <tr><td class="status-neutral">Package</td><td><strong>Offer Deep Dive</strong></td><td>Builds the value, the guarantee and the honest reasons to act now</td></tr>
+        <tr><td class="status-neutral">Package</td><td><strong>Book Builder</strong></td><td>Writes your book in your voice from your own stories: credibility and lead magnet in one</td></tr>
+        <tr><td class="status-neutral">Package</td><td><strong>SOP Creator</strong></td><td>Captures your deal process, calculators and checklists as student-ready material</td></tr>
+        <tr><td class="status-win">Reach</td><td><strong>Webinar Builder</strong></td><td>Writes a free class on private lending or creative financing that leads into your program</td></tr>
+        <tr><td class="status-win">Reach</td><td><strong>Event Launcher</strong></td><td>Plans, fills and runs a 3-day online bootcamp built from your live intensive</td></tr>
+        <tr><td class="status-win">Reach</td><td><strong>Speaking Engine</strong></td><td>Gets you onto the investing club stages and podcasts where your students already gather</td></tr>
+        <tr><td class="status-win">Reach</td><td><strong>Search Answer Engine</strong></td><td>Publishes one answer page a week so Google and AI assistants start naming you</td></tr>
+        <tr><td class="status-lose">Convert</td><td><strong>Lead Capture</strong></td><td>Builds your opt-in page, free guide and delivery automation in HighLevel</td></tr>
+        <tr><td class="status-lose">Convert</td><td><strong>Decision Machine</strong></td><td>Builds the follow-up that moves someone from curious to enrolled</td></tr>
+        <tr><td class="status-lose">Convert</td><td><strong>Proof Engine</strong></td><td>Turns your Hall of Fame mentees and past students into testimonials, with their permission</td></tr>
+        <tr><td class="status-lose">Convert</td><td><strong>Offer Page Copy</strong></td><td>Writes the sales page for your program</td></tr>
+      </table></div>
+      <p>Three more come in once the program is running: <strong>Video Director</strong> for short teaching and testimonial videos, <strong>Funnel Scorecard</strong> to see where students drop off, and <strong>Company Blueprint</strong> to hand off the work only you do today.</p>
+    </div>
+  </div>
+
+  <!-- AI WORKFORCE -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">⚡</div>
+      <div class="section-title">Recommended AI Workforce</div>
+      <div class="section-line"></div>
+    </div>
+    <div class="section-body">
+      <p><strong>Three AI roles would carry most of the load. Think of them as a starting sketch until we map your business together.</strong></p>
+      <div class="oscortex-rec"><div class="rec-header">Mentor</div><div class="rec-agent">Your Mentor Assistant</div><div class="rec-desc">Answers routine student questions around the clock from your curriculum, in your voice. Anything deal-specific comes straight back to you. Your students feel looked after at 11 PM, and you get your evenings back.</div></div>
+      <div class="oscortex-rec"><div class="rec-header">Broadcast</div><div class="rec-agent">Your Content Engine</div><div class="rec-desc">Turns every class or interview you record into an answer page, an email, short videos and social posts. You teach once. It shows up everywhere your future students are looking.</div></div>
+      <div class="oscortex-rec"><div class="rec-header">Follow-up</div><div class="rec-agent">Your Follow-up Coordinator</div><div class="rec-desc">Replies to every inquiry from students, hardship sellers and rent-to-own applicants, and keeps each one moving until they book or say no. Nobody falls through the cracks again.</div></div>
+    </div>
+  </div>
+
+  <!-- 90 DAY PATH -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">🗓️</div>
+      <div class="section-title">Your First 90 Days</div>
+      <div class="section-line"></div>
+    </div>
+    <div class="section-body">
+      <p>The goal: your method live as an online program, with a free class bringing in students, while you keep doing deals.</p>
+      <div class="multiplier-grid three">
+        <div class="multiplier-card"><div class="mc-number">M1</div><div class="mc-title">Capture and Package</div><div class="mc-desc">Discovery, avatar and positioning. AI-led interviews pull the curriculum out of your head. Then we name and shape your program.</div></div>
+        <div class="multiplier-card"><div class="mc-number">M2</div><div class="mc-title">Build</div><div class="mc-desc">Offer page, free class or guide, lead capture and follow-up. Your Mentor Assistant learns your material. Your first three student stories get captured.</div></div>
+        <div class="multiplier-card"><div class="mc-number">M3</div><div class="mc-title">Launch</div><div class="mc-desc">A free webinar or 3-day online bootcamp to your network and partner clubs. Weekly answer pages begin. We look at the results together and plan round two.</div></div>
+      </div>
+      <p>There are two ways to do this with us. <strong>Done for you</strong>, where our team builds the systems alongside you. Or <strong>The Build Room</strong>, where you build with us each week using Build Room OS. Which one fits is exactly what our first conversation is for.</p>
+    </div>
+  </div>
+
+  <!-- QUESTIONS -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">❓</div>
+      <div class="section-title">Seven Questions We Would Love to Ask You</div>
+      <div class="section-line"></div>
+    </div>
+    <div class="section-body">
+      <p>No homework required. But if any of these spark a thought before we talk, jot it down.</p>
+      <ul>
+        <li>Of your three pillars, investing, private lending and mindset, which one do your students value most?</li>
+        <li>Who do you most want more of: brand-new investors, experienced investors, or people who want to become private lenders?</li>
+        <li>How often do you teach live today, and roughly how many people come?</li>
+        <li>What does a typical student win look like after your 3-Day Intensive or Field Mentorship?</li>
+        <li>Which tools do you use today for your website, email and booking?</li>
+        <li>What would you most love off your plate in the next 90 days?</li>
+        <li>Which parts of your work do you want to keep doing yourself, no matter what?</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta-section">
+    <div class="cta-title">So, What Happens Next?</div>
+    <div class="cta-text">You asked for a call or some information by email. This is the information. The call is where it gets fun: 30 minutes, your questions and ours, and you leave with a clear picture of the first move whether we work together or not. Just reply to Lanny's email with a couple of times that suit you.</div>
+    <div class="cta-text ps"><strong>P.S.</strong> Even if you never talk to us, fix those call buttons this week. Somebody is trying to reach you right now.</div>
+  </div>
+
+  <!-- SOURCES -->
+  <div class="section sources">
+    <div class="section-header">
+      <div class="section-icon">📁</div>
+      <div class="section-title">Sources</div>
+      <div class="section-line"></div>
+    </div>
+    <div class="section-body">
+      <p>Compiled from publicly available information and AI analysis on December 8, 2026. Anything marked as our guess is open to correction.</p>
+      <ul>
+        <li><a href="https://diraedevelopment.com/">Di-Rae Development: home page</a></li>
+        <li><a href="https://diraedevelopment.com/rent-to-own">Di-Rae Development: rent-to-own program</a></li>
+        <li><a href="https://shelleyhagen.com">Shelley Hagen: personal site</a></li>
+        <li><a href="https://lagerandlistings.buzzsprout.com/1924524/episodes/11170180-how-one-real-investor-wholesaled-jet-fuel">Lager and Listings podcast (August 21, 2022)</a></li>
+        <li><a href="https://pod.co/the-real-estate-investing/creative-real-estate-investing-mastermind-with-jarek-bucholc-and-his-guests-shelley-hagen">Real Estate Automations podcast with Jarek Bucholc (September 25, 2019)</a></li>
+        <li><a href="https://www.bigmarker.com/rei/ssrei-le2-shagen">Street Smart REI webinar: My Real Estate Investing Journey</a></li>
+        <li>Introduction from Mike Nott, December 2026</li>
+      </ul>
+    </div>
+  </div>
+
+</div>
+
+<div class="footer">
+  <div class="footer-brand">PREPARED BY <span>OSCORTEX</span> // AI MOMENTUM LABS // DECEMBER 2026</div>
+  <div class="footer-legal">This intelligence report was compiled using publicly available information and AI analysis.</div>
+</div>
+
+</body>
+</html>
