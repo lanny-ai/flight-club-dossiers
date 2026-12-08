@@ -521,6 +521,12 @@
   @media (max-width: 700px) { .multiplier-grid.three { grid-template-columns: 1fr; } .comp-table { font-size: 12px; } .comp-table td, .comp-table th { padding: 6px 6px; } }
   .cta-text.ps { font-size: 13px; color: #a09888; margin-bottom: 0; }
   .sources .section-body { font-size: 12px; }
+
+  .hero-frame { position: relative; width: 100%; aspect-ratio: 16/9; border-radius: 8px; overflow: hidden; border: 1px solid rgba(196,30,30,0.25); box-shadow: 0 16px 48px rgba(0,0,0,0.5); background: linear-gradient(135deg, rgba(180,40,40,0.15), rgba(20,20,30,0.9)); }
+  .hero-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .hero-overlay { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,10,15,0) 45%, rgba(10,10,15,0.85) 100%); pointer-events: none; }
+  .hero-caption { position: absolute; left: 24px; bottom: 20px; font-family: 'Oswald', sans-serif; font-size: clamp(1rem, 3vw, 1.5rem); font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: #f0ece6; line-height: 1.25; text-shadow: 0 2px 12px rgba(0,0,0,0.7); }
+  .hero-caption span { color: #d4a24c; font-size: 0.75em; }
 </style>
 </head>
 <body>
@@ -546,13 +552,14 @@
     <div class="subject-url">diraedevelopment.com</div>
   </div>
 
-  <!-- VIDEO -->
+  <!-- HERO -->
   <div class="video-section">
-    <div class="video-placeholder">
-      <div class="icon">🎬</div>
-      <div class="text">Personalized Video Briefing Coming Soon</div>
+    <div class="hero-frame">
+      <img src="https://cdn.gamma.app/loo08jtcb13d0wq/design-anything/rzBC8montJhSZ8GcdViXl/RgoSZXijzixnNvZHjxoL-.jpg" alt="A lamp-lit desk with property deal files, house keys and a model home, looking out over the Calgary skyline and the Rocky Mountains at dusk" onerror="this.parentNode.classList.add('hero-missing');this.remove();">
+      <div class="hero-overlay"></div>
+      <div class="hero-caption">From one room in Calgary<br><span>to students across North America</span></div>
     </div>
-    <div class="video-label">// PERSONALIZED BRIEFING // PREPARED EXCLUSIVELY FOR SHELLEY //</div>
+    <div class="video-label">// FIELD VIEW: CALGARY, ALBERTA // PREPARED EXCLUSIVELY FOR SHELLEY //</div>
   </div>
 
   <!-- OPENING LETTER -->
